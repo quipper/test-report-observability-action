@@ -16,7 +16,7 @@ jobs:
         continue-on-error: true
         with:
           filter-workflow-names: e2e
-      - uses: int128/rerun-workflows-action@f691f1b4f203ad1b3f41ec95c81f2a2308220edd # v1.19.0
+      - uses: int128/rerun-workflows-action@27dc75813e764b00e7631b53cbc366c3a3690d52 # v1.20.0
 
       # Finally, wait for all workflows.
       - uses: int128/wait-for-workflows-action@30773005c6cb51df47a6b3d85fc8602fcf717894 # v1.111.0
